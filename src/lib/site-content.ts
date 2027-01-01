@@ -1,23 +1,23 @@
-import heroImg from "@/assets/hero.jpg.asset.json";
-import raumImg from "@/assets/raum.jpg.asset.json";
-import handImg from "@/assets/hand.jpg.asset.json";
-import kindImg from "@/assets/kind.jpg.asset.json";
-import seniorenImg from "@/assets/senioren.jpg.asset.json";
-import orthoImg from "@/assets/ortho.jpg.asset.json";
-import neuroImg from "@/assets/neuro.jpg.asset.json";
-import psychImg from "@/assets/psych.jpg.asset.json";
-import materialImg from "@/assets/material.jpg.asset.json";
-import empfangImg from "@/assets/empfang.jpg.asset.json";
+import heroImg from "@/assets/hero.jpg";
+import raumImg from "@/assets/raum.jpg";
+import handImg from "@/assets/hand.jpg";
+import kindImg from "@/assets/kind.jpg";
+import seniorenImg from "@/assets/senioren.jpg";
+import orthoImg from "@/assets/ortho.jpg";
+import neuroImg from "@/assets/neuro.jpg";
+import psychImg from "@/assets/psych.jpg";
+import materialImg from "@/assets/material.jpg";
+import empfangImg from "@/assets/empfang.jpg";
 
 export const SITE_NAME = "Ergotherapie Pieper";
 export const INSTAGRAM_URL = "https://www.instagram.com/ergotherapie.pieper/";
 export const INSTAGRAM_HANDLE = "@ergotherapie.pieper";
 
 export const images = {
-  hero: heroImg.url,
-  raum: raumImg.url,
-  material: materialImg.url,
-  empfang: empfangImg.url,
+  hero: heroImg,
+  raum: raumImg,
+  material: materialImg,
+  empfang: empfangImg,
 };
 
 export interface Specialty {
@@ -49,7 +49,7 @@ export const specialties: Specialty[] = [
       "Karpaltunnelsyndrom und Nervenverletzungen",
       "Narbenbehandlung und Sensibilitätstraining",
     ],
-    image: handImg.url,
+    image: handImg,
     imageAlt: "Hände kneten orangefarbene Therapieknete auf einem Holztisch",
   },
   {
@@ -69,7 +69,7 @@ export const specialties: Specialty[] = [
       "Wahrnehmungs- und Koordinationsschwierigkeiten",
       "Unterstützung im sozialen Miteinander",
     ],
-    image: kindImg.url,
+    image: kindImg,
     imageAlt: "Ein Kind stapelt konzentriert bunte Holzbausteine",
   },
   {
@@ -87,7 +87,7 @@ export const specialties: Specialty[] = [
       "Nachlassende Kraft, Beweglichkeit und Ausdauer",
       "Gedächtnis- und Orientierungstraining",
     ],
-    image: seniorenImg.url,
+    image: seniorenImg,
     imageAlt: "Ein älteres Paar geht Arm in Arm eine Allee entlang",
   },
   {
@@ -105,7 +105,7 @@ export const specialties: Specialty[] = [
       "Beschwerden an Schulter, Arm und Wirbelsäule",
       "Gelenkschutz und Alltagstraining",
     ],
-    image: orthoImg.url,
+    image: orthoImg,
     imageAlt: "Ein Mann trainiert mit einem Übungsband seine Schulter",
   },
   {
@@ -124,7 +124,7 @@ export const specialties: Specialty[] = [
       "Schädel-Hirn-Verletzungen",
       "Polyneuropathien und Querschnittlähmung",
     ],
-    image: neuroImg.url,
+    image: neuroImg,
     imageAlt: "Eine Frau setzt Holzstifte in ein Steckbrett",
   },
   {
@@ -143,7 +143,7 @@ export const specialties: Specialty[] = [
       "Psychosen",
       "Abhängigkeitserkrankungen",
     ],
-    image: psychImg.url,
+    image: psychImg,
     imageAlt: "Ein Mann formt in Ruhe eine kleine Schale aus Ton",
   },
 ];
